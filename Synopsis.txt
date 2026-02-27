@@ -1,0 +1,62 @@
+Title:
+
+Employee Management System using Core Java
+
+Introduction:
+
+The Employee Management System is a console-based application developed using Core Java. The system helps organizations manage employee details efficiently. It allows users to perform operations such as adding, viewing, searching, and deleting employee records.
+
+In addition to employee management, the system also includes Attendance Management and Leave Management modules, making it a mini HR system.
+
+Objective:
+
+The objective of this project is to develop a modular Java application that demonstrates the use of Object-Oriented Programming concepts such as encapsulation, modular design, and data management.
+
+Modules:
+1. Employee Management
+
+This module allows the user to:
+
+Add Employee
+
+View Employee
+
+Search Employee
+
+Delete Employee
+
+2. Attendance Management
+
+This module allows the user to:
+
+Mark employee attendance
+
+3. Leave Management
+
+This module allows the user to:
+
+Apply leave for employees
+
+Technologies Used:
+
+Core Java
+
+OOP Concepts
+
+Collections (ArrayList)
+
+Modular Architecture
+
+Features:
+
+Menu Driven System
+
+Modular Structure
+
+Easy to Use
+
+Console Based HR System
+
+Conclusion:
+
+This project demonstrates how Java can be used to build real-world modular applications. It provides a simple yet effective way to manage employee records, attendance, and leave information.
